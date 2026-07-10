@@ -1,0 +1,1 @@
+console.log("Proyecto DOM cargado correctamente");

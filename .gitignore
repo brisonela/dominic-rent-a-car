@@ -1,0 +1,35 @@
+# Maven
+target/
+
+# Base de datos y respaldos locales
+respaldo_dominic.sql
+*.sql.bak
+backups/
+
+# Variables y credenciales locales
+.env
+*.env
+secrets/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+
+# Otros IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Windows y macOS
+Thumbs.db
+desktop.ini
+.DS_Store
